@@ -79,15 +79,3 @@ Check your Git installation by running:
 ```bash
 git --version
 ```
-
-Pages 2
-Find a page or section…
-[Home](https://github.com/drewsElearning/DemoRepo082726/wiki)
-[GH-900: GitHub Foundations](https://github.com/drewsElearning/DemoRepo082726/wiki#gh-900-github-foundations)
-[Course Overview](https://github.com/drewsElearning/DemoRepo082726/wiki#course-overview)
-[Audience](https://github.com/drewsElearning/DemoRepo082726/wiki#audience)
-[Prerequisites](https://github.com/drewsElearning/DemoRepo082726/wiki#prerequisites)
-[Module 1: Introduction to Git](https://github.com/drewsElearning/DemoRepo082726/wiki/Module-1:-Introduction-to-Git)
-Clone this wiki locally
-https://github.com/drewsElearning/DemoRepo082726.wiki.git
-Footer
