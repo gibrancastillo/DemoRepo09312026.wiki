@@ -7,7 +7,7 @@ This repository provides a practical learning environment for exploring the foun
 > [!Important]
 > This repository is designed for training and demonstration purposes. Do not store passwords, personal information, access tokens, API keys, certificates, or other sensitive information in this repository.
 
--- 
+---
 
 ## Course Overview
 
